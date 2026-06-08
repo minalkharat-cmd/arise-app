@@ -12,8 +12,10 @@ verified literature references.
    that source.
 3. Tap **Install** → open the **ARISE** app.
 
-All progress (levels, streaks, spaced-repetition, shadows) is stored only on your
-device. The app works completely offline.
+Open **Hunter ID** and tap **🔑 Sign in with Google** to back up your progress
+(levels, streaks, spaced-repetition, shadows) to the cloud and sync it across
+devices. The app still works completely offline — it syncs the next time you're
+online. Without signing in, progress is kept locally on your device.
 
 > This repository hosts the compiled app only. Educational aid — not a substitute
 > for primary sources or clinical judgement.
